@@ -1,11 +1,15 @@
-# Free Proxy List: HTTP & HTTPS, tested every minute
+# Free Proxy List: HTTP/HTTPS proxies, residential and mobile, tested every minute
 
 ![Updated every minute](https://img.shields.io/badge/updated-every%20minute-brightgreen)
 ![Format](https://img.shields.io/badge/format-txt%20%7C%20json-blue)
 
-A free list of working HTTP and HTTPS proxies. Every proxy here passed a live HTTPS test on
-[solproxy.net](https://solproxy.net/free-proxy-list) in the last check, and dead ones are dropped.
-This repository is refreshed **every minute**, sorted fastest first.
+A free list of working HTTP and HTTPS proxies for web scraping, testing and automation. Every proxy
+here passed a live HTTPS test on [solproxy.net](https://solproxy.net/free-proxy-list) in the last
+check, and dead ones are dropped. This repository is refreshed **every minute**, sorted fastest first.
+
+Each proxy is labelled by IP type, so you can take only the
+**residential** (home ISP), **mobile** (carrier) or **datacenter** ones, or only one country.
+Plain text and JSON, no sign-up.
 
 <!-- stats -->
 **Last update:** 2026-12-12 10:47 UTC  
@@ -125,8 +129,9 @@ They are not SOLProxy's own network. They are slow, they die within minutes or h
 targets block them. Some intercept HTTPS (they present their own certificate), so
 **never send passwords, cookies or personal data through them**.
 
-For scraping that has to keep working, SOLProxy sells residential proxies at **$0.30/GB**,
-pay as you go, no subscription: [solproxy.net/pricing](https://solproxy.net/pricing).
+For scraping that has to keep working, SOLProxy sells rotating residential proxies at **$1.50/GB**
+pay as you go, or from **$0.89/GB** in prepaid packages, no subscription:
+[solproxy.net/pricing](https://solproxy.net/pricing).
 
 ## How it works
 
